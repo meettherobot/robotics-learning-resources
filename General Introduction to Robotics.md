@@ -3,6 +3,9 @@
 ### IEEE ROBOTS Guide 
 https://robotsguide.com from IEEE has a great collection of  robots easy to filter by category, features and origin. For each robot you will find a consistent description, but also lots of multimedia materials.
 
+### BotsTest
+[BotsTest](https://botstest.com/) is a browsable reference for robot platforms by form and application. Its robot profiles link to source material for the specifications, and the [beginner roadmaps](https://botstest.com/roadmaps/) connect the catalog to hands-on learning.
+
 ### National Geographic Robots Dossier, Sep 2020
 [The robot revolution has arrived](https://www.nationalgeographic.com/magazine/article/the-robot-revolution-has-arrived-feature) is an extensive article from National Geographic which covers current state of the domain, how existing robots impact our lives and what future might bring.
 
